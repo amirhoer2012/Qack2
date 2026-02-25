@@ -1,11 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 using Qack2.Components;
@@ -40,7 +33,6 @@ namespace Qack2
         private void deactivateContextMenuToolStripMenuItem_Click(object sender, EventArgs e)
         {
             StorageHelper.Deactivate();
-
         }
     }
 }
