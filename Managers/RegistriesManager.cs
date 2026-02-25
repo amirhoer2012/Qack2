@@ -38,7 +38,7 @@ namespace Qack2.Managers
             {
                 SaveCompositeIntoFile(reg);
             }
-            cachedRegistries = nodes.ToDictionary(c => c.Name, c => c);
+            cachedRegistries = nodes.ToDictionary(c => c.KeyName, c => c);
         }
 
         private void SaveCompositeIntoFile(
